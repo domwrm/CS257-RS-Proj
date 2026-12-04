@@ -1,0 +1,4 @@
+query,sql_ms,python_compute_ms,python_total_ms,export_ms,mb_transferred,same_result
+Popularity,685.2,82.1,9307.1,9224.9,71.4,True
+Similarity,4041.6,186.8,9411.7,9224.9,71.4,True
+Top-10 user,2154.7,44.3,9269.2,9224.9,71.4,True

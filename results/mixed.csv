@@ -1,0 +1,4 @@
+layout,top10_idle_ms,top10_under_load_ms,queries_run,inserts_per_s
+row,1026.2,1130.1,14,1740
+columnar,1988.5,1981.7,11,2005
+hybrid,1943.4,1935.7,11,1790

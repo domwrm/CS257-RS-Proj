@@ -1,0 +1,5 @@
+huggingface_hub
+polars
+psycopg[binary]
+matplotlib
+streamlit

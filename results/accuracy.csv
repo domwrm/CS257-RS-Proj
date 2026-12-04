@@ -1,0 +1,5 @@
+method,recall_at_20,ndcg_at_20,users
+popularity,0.0,0.0,100
+user_cf,0.005,0.0016,100
+
+identical_across_layouts,20/20
